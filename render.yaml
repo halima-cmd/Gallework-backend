@@ -1,0 +1,49 @@
+# Blueprint Render : New > Blueprint > ce dépôt. Les valeurs "sync: false" sont demandées à la création.
+services:
+  - type: web
+    name: gallework-backend
+    runtime: docker
+    plan: free
+    region: frankfurt
+    branch: main
+    healthCheckPath: /api/formations
+    envVars:
+      # Base Supabase (Session pooler, compatible IPv4)
+      - key: DB_URL
+        sync: false
+      - key: DB_USERNAME
+        sync: false
+      - key: DB_PASSWORD
+        sync: false
+      - key: JWT_SECRET
+        generateValue: true
+      # PDF dans Supabase Storage
+      - key: STORAGE_TYPE
+        value: supabase
+      - key: SUPABASE_URL
+        sync: false
+      - key: SUPABASE_SERVICE_KEY
+        sync: false
+      # Front (Netlify) : origines autorisées à appeler l'API + liens dans les emails
+      - key: CORS_ALLOWED_ORIGINS
+        value: https://gallework-sports.com,https://www.gallework-sports.com
+      - key: FRONT_URL
+        value: https://gallework-sports.com
+      # Premier compte administrateur
+      - key: ADMIN_EMAIL
+        sync: false
+      - key: ADMIN_PASSWORD
+        sync: false
+      # Emails (Gmail)
+      - key: MAIL_HOST
+        value: smtp.gmail.com
+      - key: MAIL_USERNAME
+        sync: false
+      - key: MAIL_PASSWORD
+        sync: false
+      - key: MAIL_FROM
+        sync: false
+      - key: SWAGGER_ENABLED
+        value: "false"
+      - key: APP_TIMEZONE
+        value: Africa/Dakar
