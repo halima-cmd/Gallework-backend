@@ -1,0 +1,9 @@
+# Jamais dans l'image : secrets, fichiers locaux, compilation
+.env
+.env.*
+uploads/
+target/
+.idea/
+.git/
+*.iml
+HELP.md
