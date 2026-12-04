@@ -24,13 +24,14 @@ construit depuis ce dépôt avec le `Dockerfile`.
 1. https://render.com > *New* > *Blueprint* > choisir le dépôt `Gallework-backend` (lit `render.yaml`, branche `main`).
 2. Renseigner les valeurs demandées :
    - `DB_URL`, `DB_USERNAME`, `DB_PASSWORD`, `SUPABASE_URL`, `SUPABASE_SERVICE_KEY` (étape 1)
-   - `CORS_ALLOWED_ORIGINS` et `FRONT_URL` : l'URL du front déployé (ex. `https://gallework.vercel.app`)
+   - `CORS_ALLOWED_ORIGINS` et `FRONT_URL` sont déjà fixés dans `render.yaml` : `https://gallework-sports.com` (front sur Netlify)
    - `ADMIN_EMAIL` / `ADMIN_PASSWORD` : premier compte administrateur (créé au démarrage s'il n'existe pas)
    - `MAIL_USERNAME`, `MAIL_PASSWORD` (mot de passe d'application Gmail), `MAIL_FROM`
    - `JWT_SECRET` est généré automatiquement par Render.
 3. Le premier déploiement construit l'image (quelques minutes). L'API est ensuite sur `https://gallework-backend.onrender.com`.
    Vérification : `https://gallework-backend.onrender.com/api/formations` doit renvoyer la liste des formations.
-4. Côté front : `VITE_API_URL=https://gallework-backend.onrender.com` au moment du build du front.
+4. Côté front (Netlify) : *Site configuration* > *Environment variables* > `VITE_API_URL` = l'URL Render
+   (ex. `https://gallework-backend.onrender.com`, sans `/` final), puis *Deploys* > *Trigger deploy*.
 
 Chaque push sur `main` redéploie automatiquement.
 
