@@ -1,0 +1,1692 @@
+[
+  {
+    "id": 1,
+    "type": "METIER",
+    "title": "Manager Sportif Professionnel",
+    "category": "Sport",
+    "level": "Intermédiaire",
+    "price": 250000,
+    "currency": "XOF",
+    "duration": "8 semaines",
+    "imageUrl": "https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=400&h=250&fit=crop",
+    "description": "Développez les compétences nécessaires pour travailler dans l'industrie sportive. Ce programme intensif couvre la gestion d'équipe, la communication, la stratégie et le leadership dans un contexte sportif professionnel.",
+    "objectives": [
+      "Maîtriser les fondamentaux du management sportif",
+      "Gérer une équipe de façon efficace et bienveillante",
+      "Élaborer une stratégie sportive à court et long terme",
+      "Communiquer avec les médias et les partenaires",
+      "Comprendre les aspects juridiques et financiers du sport"
+    ],
+    "trainerName": "Ibrahima Diallo",
+    "trainerRole": "Ancien directeur sportif, 15 ans d'expérience en management de clubs professionnels au Sénégal et en Europe.",
+    "trainerBio": null,
+    "trainerAvatarUrl": null,
+    "testimonials": [
+      {
+        "name": "Fatou Ndiaye",
+        "stars": 5,
+        "text": "Formation excellente, très pratique et bien structurée. J'ai pu décrocher un poste de manager adjoint dans un club de Dakar."
+      },
+      {
+        "name": "Moussa Sarr",
+        "stars": 4,
+        "text": "Contenu riche et formateur très disponible. Quelques modules auraient pu être plus approfondis mais globalement très satisfait."
+      }
+    ],
+    "published": true,
+    "modules": [
+      {
+        "title": "Module 1 – Introduction au management sportif",
+        "duration": "1 semaine",
+        "lessons": [
+          {
+            "code": "p1-1-1",
+            "title": "Qu'est-ce que le management sportif ?",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p1-1-2",
+            "title": "Histoire et évolution du sport professionnel",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p1-1-3",
+            "title": "Les acteurs clés de l'écosystème sportif",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p1-1-4",
+            "title": "Rôles et responsabilités du manager",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p1-1-5",
+            "title": "Étude de cas : grands managers sportifs",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p1-1-6",
+            "title": "Quiz de validation",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          }
+        ]
+      },
+      {
+        "title": "Module 2 – Leadership et gestion d'équipe",
+        "duration": "2 semaines",
+        "lessons": [
+          {
+            "code": "p1-2-1",
+            "title": "Styles de leadership adaptés au sport",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p1-2-2",
+            "title": "Motivation et cohésion d'équipe",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p1-2-3",
+            "title": "Gestion des conflits",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p1-2-4",
+            "title": "Communication non verbale",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p1-2-5",
+            "title": "Ateliers pratiques",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p1-2-6",
+            "title": "Retours d'expérience de coaches professionnels",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p1-2-7",
+            "title": "Mise en situation",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p1-2-8",
+            "title": "Évaluation",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          }
+        ]
+      },
+      {
+        "title": "Module 3 – Stratégie et planification",
+        "duration": "2 semaines",
+        "lessons": [
+          {
+            "code": "p1-3-1",
+            "title": "Analyse SWOT appliquée au sport",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p1-3-2",
+            "title": "Planification de la saison",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p1-3-3",
+            "title": "Objectifs SMART",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p1-3-4",
+            "title": "Suivi et ajustement des performances",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p1-3-5",
+            "title": "Scouting et recrutement",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p1-3-6",
+            "title": "Gestion des blessures et récupération",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p1-3-7",
+            "title": "Projet de fin de module",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          }
+        ]
+      },
+      {
+        "title": "Module 4 – Communication et partenariats",
+        "duration": "1 semaine",
+        "lessons": [
+          {
+            "code": "p1-4-1",
+            "title": "Relations presse et médias",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p1-4-2",
+            "title": "Réseaux sociaux pour les clubs sportifs",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p1-4-3",
+            "title": "Négociation de partenariats",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p1-4-4",
+            "title": "Image de marque personnelle",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p1-4-5",
+            "title": "Simulation d'interview",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          }
+        ]
+      },
+      {
+        "title": "Module 5 – Finance et droit du sport",
+        "duration": "2 semaines",
+        "lessons": [
+          {
+            "code": "p1-5-1",
+            "title": "Budget d'un club sportif",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p1-5-2",
+            "title": "Contrats de travail dans le sport",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p1-5-3",
+            "title": "Droits TV et licences",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p1-5-4",
+            "title": "Fiscalité des sportifs",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p1-5-5",
+            "title": "Gestion des transferts",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p1-5-6",
+            "title": "Éthique et déontologie",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p1-5-7",
+            "title": "Prévention du dopage",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p1-5-8",
+            "title": "Réglementation internationale",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p1-5-9",
+            "title": "Examen final",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "type": "METIER",
+    "title": "Streaming et contenus Esports",
+    "category": "eSport",
+    "level": "Avancé",
+    "price": 300000,
+    "currency": "XOF",
+    "duration": "12 semaines",
+    "imageUrl": "https://images.unsplash.com/photo-1542751371-adc38448a05e?w=400&h=250&fit=crop",
+    "description": "Formation complète pour devenir coach eSport certifié. Apprenez à analyser les performances, structurer l'entraînement et préparer des équipes pour les compétitions nationales et internationales.",
+    "objectives": [
+      "Analyser les métriques de performance en jeu",
+      "Concevoir des plans d'entraînement adaptés",
+      "Gérer la pression compétitive et le mental des joueurs",
+      "Maîtriser les outils d'analyse vidéo",
+      "Encadrer une équipe en tournoi"
+    ],
+    "trainerName": "Awa Traoré",
+    "trainerRole": "Coach eSport certifiée, ancienne capitaine de l'équipe nationale sénégalaise de eSport, 8 ans d'expérience.",
+    "trainerBio": null,
+    "trainerAvatarUrl": null,
+    "testimonials": [
+      {
+        "name": "Cheikh Ba",
+        "stars": 5,
+        "text": "Je suis passé de joueur amateur à coach professionnel grâce à cette formation. Le module sur la psychologie m'a vraiment ouvert les yeux."
+      },
+      {
+        "name": "Rokhaya Fall",
+        "stars": 5,
+        "text": "Awa est une formatrice hors pair. Pédagogue, exigeante et toujours disponible. Je recommande à 100%."
+      }
+    ],
+    "published": true,
+    "modules": [
+      {
+        "title": "Module 1 – Écosystème eSport",
+        "duration": "1 semaine",
+        "lessons": [
+          {
+            "code": "p2-1-1",
+            "title": "Histoire et croissance de l'eSport mondial",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p2-1-2",
+            "title": "Les titres majeurs : League of Legends, Valorant, FIFA, etc.",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p2-1-3",
+            "title": "Structures des organisations professionnelles",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p2-1-4",
+            "title": "Le rôle du coach dans une équipe eSport",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p2-1-5",
+            "title": "Quiz d'entrée",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          }
+        ]
+      },
+      {
+        "title": "Module 2 – Analyse de la performance",
+        "duration": "3 semaines",
+        "lessons": [
+          {
+            "code": "p2-2-1",
+            "title": "Outils d'analyse : OP.GG, Mobalytics, etc.",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p2-2-2",
+            "title": "Lecture et interprétation des statistiques",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p2-2-3",
+            "title": "Analyse vidéo des matchs",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p2-2-4",
+            "title": "Identification des patterns adverses",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p2-2-5",
+            "title": "Correction des erreurs individuelles",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p2-2-6",
+            "title": "KPI et objectifs de progression",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p2-2-7",
+            "title": "Atelier : analyse d'un replay complet",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p2-2-8",
+            "title": "Débriefing collectif",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p2-2-9",
+            "title": "Rapport de performance type",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p2-2-10",
+            "title": "Évaluation pratique",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          }
+        ]
+      },
+      {
+        "title": "Module 3 – Coaching mental et communication",
+        "duration": "2 semaines",
+        "lessons": [
+          {
+            "code": "p2-3-1",
+            "title": "Psychologie du joueur de haut niveau",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p2-3-2",
+            "title": "Gestion du tilt et de la pression",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p2-3-3",
+            "title": "Techniques de communication positive",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p2-3-4",
+            "title": "Cohésion d'équipe en ligne et en LAN",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p2-3-5",
+            "title": "Préparation mentale avant un tournoi",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p2-3-6",
+            "title": "Récupération après une défaite",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p2-3-7",
+            "title": "Séance avec un psychologue du sport",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p2-3-8",
+            "title": "Étude de cas : équipe en crise",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          }
+        ]
+      },
+      {
+        "title": "Module 4 – Stratégie et préparation des matchs",
+        "duration": "4 semaines",
+        "lessons": [
+          {
+            "code": "p2-4-1",
+            "title": "Construction d'une stratégie de jeu",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p2-4-2",
+            "title": "Draft et composition d'équipe",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p2-4-3",
+            "title": "Scouting de l'adversaire",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p2-4-4",
+            "title": "Préparation d'un book tactique",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p2-4-5",
+            "title": "Simulation de match officiel",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p2-4-6",
+            "title": "Ajustements en cours de partie",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p2-4-7",
+            "title": "Communication en direct (in-game calls)",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p2-4-8",
+            "title": "Analyse post-match",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p2-4-9",
+            "title": "Bootcamp simulé",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p2-4-10",
+            "title": "Gestion du calendrier compétitif",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p2-4-11",
+            "title": "Projet final : coacher une équipe amateur",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p2-4-12",
+            "title": "Présentation devant un jury",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "type": "METIER",
+    "title": "Analyse vidéo",
+    "category": "Sport",
+    "level": "Intermédiaire",
+    "price": 200000,
+    "currency": "XOF",
+    "duration": "10 semaines",
+    "imageUrl": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=400&h=250&fit=crop",
+    "description": "Maîtrisez les stratégies marketing appliquées au sport. De la gestion de communauté à la négociation de sponsoring, devenez un expert en communication sportive.",
+    "objectives": [
+      "Construire et gérer une stratégie marketing sportive",
+      "Créer et animer des communautés en ligne",
+      "Négocier et gérer des contrats de sponsoring",
+      "Produire du contenu engageant pour les réseaux sociaux",
+      "Analyser les performances marketing"
+    ],
+    "trainerName": "Mariama Cissé",
+    "trainerRole": "Directrice marketing d'une fédération sportive nationale, 12 ans d'expérience en marketing et communication.",
+    "trainerBio": null,
+    "trainerAvatarUrl": null,
+    "testimonials": [
+      {
+        "name": "Oumar Diop",
+        "stars": 4,
+        "text": "Formation très complète sur les réseaux sociaux et le sponsoring. J'ai pu mettre en pratique rapidement ce que j'ai appris."
+      },
+      {
+        "name": "Adja Sow",
+        "stars": 5,
+        "text": "Mariama est inspirante ! Elle partage des cas réels tirés de son expérience. Une formation que je conseille à tous les passionnés de sport."
+      }
+    ],
+    "published": true,
+    "modules": [
+      {
+        "title": "Module 1 – Fondamentaux du marketing sportif",
+        "duration": "2 semaines",
+        "lessons": [
+          {
+            "code": "p3-1-1",
+            "title": "Spécificités du marketing dans le sport",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p3-1-2",
+            "title": "Les grandes campagnes sportives mondiales",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p3-1-3",
+            "title": "Segmentation et ciblage dans le sport",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p3-1-4",
+            "title": "Positionnement de marque sportive",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p3-1-5",
+            "title": "Analyse de la concurrence",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p3-1-6",
+            "title": "Outils de veille marketing",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p3-1-7",
+            "title": "Cas pratique : audit d'un club",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          }
+        ]
+      },
+      {
+        "title": "Module 2 – Réseaux sociaux et contenu",
+        "duration": "3 semaines",
+        "lessons": [
+          {
+            "code": "p3-2-1",
+            "title": "Instagram, TikTok, Twitter pour le sport",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p3-2-2",
+            "title": "Création de contenu vidéo sportif",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p3-2-3",
+            "title": "Storytelling d'athlète",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p3-2-4",
+            "title": "Live streaming et couverture événementielle",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p3-2-5",
+            "title": "Community management",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p3-2-6",
+            "title": "Publicité payante (Meta Ads, etc.)",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p3-2-7",
+            "title": "Mesure de l'engagement",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p3-2-8",
+            "title": "Atelier création de contenu",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p3-2-9",
+            "title": "Revue de portfolio",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          }
+        ]
+      },
+      {
+        "title": "Module 3 – Sponsoring et partenariats",
+        "duration": "3 semaines",
+        "lessons": [
+          {
+            "code": "p3-3-1",
+            "title": "Typologie des partenariats sportifs",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p3-3-2",
+            "title": "Construction d'un dossier de sponsoring",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p3-3-3",
+            "title": "Techniques de prospection",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p3-3-4",
+            "title": "Négociation et rédaction de contrat",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p3-3-5",
+            "title": "Activation des partenariats",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p3-3-6",
+            "title": "ROI et reporting sponsor",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p3-3-7",
+            "title": "Relations avec les agents et clubs",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p3-3-8",
+            "title": "Simulation de pitch commercial",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          }
+        ]
+      },
+      {
+        "title": "Module 4 – Événementiel et expérience fan",
+        "duration": "2 semaines",
+        "lessons": [
+          {
+            "code": "p3-4-1",
+            "title": "Organisation d'événements sportifs",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p3-4-2",
+            "title": "Fan experience et hospitalité",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p3-4-3",
+            "title": "Marketing digital en live event",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p3-4-4",
+            "title": "Billetterie et gestion de l'affluence",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p3-4-5",
+            "title": "Bilan post-événement",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p3-4-6",
+            "title": "Projet final",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "type": "METIER",
+    "title": "Formation Agent de Joeur",
+    "category": "Sport",
+    "level": "Avancé",
+    "price": 350000,
+    "currency": "XOF",
+    "duration": "14 semaines",
+    "imageUrl": "https://images.unsplash.com/photo-1517649763962-0c623066013b?w=400&h=250&fit=crop",
+    "description": "Pilotez efficacement un club ou une organisation sportive. De la comptabilité à la gouvernance, cette formation vous donne toutes les clés pour diriger une structure sportive professionnelle.",
+    "objectives": [
+      "Gérer la comptabilité et le budget d'un club",
+      "Maîtriser la gouvernance et le cadre juridique",
+      "Recruter et fidéliser des ressources humaines",
+      "Développer les infrastructures et équipements",
+      "Établir un projet de développement à 5 ans"
+    ],
+    "trainerName": "Abdoulaye Niang",
+    "trainerRole": "Président de club sportif pendant 10 ans, consultant en gouvernance sportive pour plusieurs fédérations africaines.",
+    "trainerBio": null,
+    "trainerAvatarUrl": null,
+    "testimonials": [
+      {
+        "name": "Ndèye Mbaye",
+        "stars": 5,
+        "text": "Grâce à cette formation, j'ai pu restructurer notre association sportive et obtenir nos premières subventions publiques."
+      },
+      {
+        "name": "Lamine Diouf",
+        "stars": 4,
+        "text": "Très bonne formation, dense mais enrichissante. Le module sur les RH m'a particulièrement aidé dans mon quotidien."
+      }
+    ],
+    "published": true,
+    "modules": [
+      {
+        "title": "Module 1 – Gouvernance et statuts",
+        "duration": "2 semaines",
+        "lessons": [
+          {
+            "code": "p4-1-1",
+            "title": "Formes juridiques d'un club sportif",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p4-1-2",
+            "title": "Rédaction et modification des statuts",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p4-1-3",
+            "title": "Assemblée générale et conseil d'administration",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p4-1-4",
+            "title": "Rôles des dirigeants bénévoles et salariés",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p4-1-5",
+            "title": "Conformité réglementaire fédérale",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p4-1-6",
+            "title": "Gestion des licences et affiliations",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p4-1-7",
+            "title": "Étude de cas",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          }
+        ]
+      },
+      {
+        "title": "Module 2 – Gestion financière",
+        "duration": "3 semaines",
+        "lessons": [
+          {
+            "code": "p4-2-1",
+            "title": "Comptabilité associative",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p4-2-2",
+            "title": "Élaboration du budget annuel",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p4-2-3",
+            "title": "Suivi et contrôle budgétaire",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p4-2-4",
+            "title": "Sources de financement (subventions, billetterie, sponsors)",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p4-2-5",
+            "title": "Appels à projets publics",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p4-2-6",
+            "title": "Audit interne",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p4-2-7",
+            "title": "Logiciels de gestion comptable",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p4-2-8",
+            "title": "Gestion de la trésorerie",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p4-2-9",
+            "title": "Rapport financier annuel",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p4-2-10",
+            "title": "Examen de mi-parcours",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          }
+        ]
+      },
+      {
+        "title": "Module 3 – Ressources humaines",
+        "duration": "3 semaines",
+        "lessons": [
+          {
+            "code": "p4-3-1",
+            "title": "Recrutement d'entraîneurs et de staff",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p4-3-2",
+            "title": "Contrats de travail dans le sport",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p4-3-3",
+            "title": "Formation continue des salariés",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p4-3-4",
+            "title": "Gestion des bénévoles",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p4-3-5",
+            "title": "Prévention des risques professionnels",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p4-3-6",
+            "title": "Management interculturel",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p4-3-7",
+            "title": "Résolution des conflits internes",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p4-3-8",
+            "title": "Évaluation de la performance",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          }
+        ]
+      },
+      {
+        "title": "Module 4 – Infrastructures et développement",
+        "duration": "3 semaines",
+        "lessons": [
+          {
+            "code": "p4-4-1",
+            "title": "Gestion des installations sportives",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p4-4-2",
+            "title": "Maintenance et sécurité des équipements",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p4-4-3",
+            "title": "Projets de construction et rénovation",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p4-4-4",
+            "title": "Plan de développement durable",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p4-4-5",
+            "title": "Accessibilité et inclusion",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p4-4-6",
+            "title": "Partenariats publics-privés",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p4-4-7",
+            "title": "Projet de développement à 5 ans",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p4-4-8",
+            "title": "Présentation devant un jury",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "p4-4-9",
+            "title": "Certification finale",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 101,
+    "type": "DECOUVERTE",
+    "title": "Découvrir la Nutrition Sportive",
+    "category": "Sport",
+    "level": "Débutant",
+    "price": 0,
+    "currency": "XOF",
+    "duration": "2 heures",
+    "imageUrl": "https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=400&h=250&fit=crop",
+    "description": "Les bases de l'alimentation adaptée aux sportifs. Découvrez comment l'alimentation influence vos performances et votre récupération.",
+    "objectives": [
+      "Comprendre les macronutriments essentiels",
+      "Adapter son alimentation avant et après l'effort",
+      "Éviter les erreurs nutritionnelles courantes"
+    ],
+    "trainerName": "Dr. Seynabou Dème",
+    "trainerRole": "Nutritionniste sportive diplômée, collabore avec plusieurs clubs professionnels au Sénégal.",
+    "trainerBio": null,
+    "trainerAvatarUrl": null,
+    "testimonials": [
+      {
+        "name": "Khadim Ly",
+        "stars": 5,
+        "text": "Simple, clair et très utile ! J'ai compris pourquoi je me fatiguais si vite lors de mes entraînements."
+      }
+    ],
+    "published": true,
+    "modules": [
+      {
+        "title": "Les bases de la nutrition",
+        "duration": "45 min",
+        "lessons": [
+          {
+            "code": "d101-1-1",
+            "title": "Protéines, glucides et lipides : rôles et sources",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "d101-1-2",
+            "title": "Hydratation et micronutriments",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "d101-1-3",
+            "title": "Nutrition avant l'effort",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          }
+        ]
+      },
+      {
+        "title": "Nutrition et récupération",
+        "duration": "45 min",
+        "lessons": [
+          {
+            "code": "d101-2-1",
+            "title": "Fenêtre anabolique et récupération",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "d101-2-2",
+            "title": "Compléments alimentaires : utiles ou non ?",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "d101-2-3",
+            "title": "Plan nutritionnel simplifié",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 102,
+    "type": "DECOUVERTE",
+    "title": "Comprendre l'univers de l'eSport",
+    "category": "eSport",
+    "level": "Débutant",
+    "price": 0,
+    "currency": "XOF",
+    "duration": "1h30",
+    "imageUrl": "https://images.unsplash.com/photo-1598550476439-6847785fcea6?w=400&h=250&fit=crop",
+    "description": "Découvrez les métiers et opportunités du secteur eSport. Un panorama complet pour comprendre cet univers en pleine explosion.",
+    "objectives": [
+      "Connaître les principaux jeux compétitifs",
+      "Identifier les métiers de l'eSport",
+      "Comprendre le modèle économique des organisations"
+    ],
+    "trainerName": "Awa Traoré",
+    "trainerRole": "Coach eSport certifiée et ambassadrice du gaming africain.",
+    "trainerBio": null,
+    "trainerAvatarUrl": null,
+    "testimonials": [
+      {
+        "name": "Aminata Koné",
+        "stars": 5,
+        "text": "J'ignorais tout de l'eSport et maintenant je sais exactement vers quel métier me diriger. Merci !"
+      }
+    ],
+    "published": true,
+    "modules": [
+      {
+        "title": "L'eSport en 2024",
+        "duration": "45 min",
+        "lessons": [
+          {
+            "code": "d102-1-1",
+            "title": "Chiffres clés du marché mondial",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "d102-1-2",
+            "title": "Les grandes compétitions internationales",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "d102-1-3",
+            "title": "L'eSport en Afrique et au Sénégal",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          }
+        ]
+      },
+      {
+        "title": "Les métiers et opportunités",
+        "duration": "45 min",
+        "lessons": [
+          {
+            "code": "d102-2-1",
+            "title": "Joueur, coach, analyste, manager…",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "d102-2-2",
+            "title": "Comment se lancer dans l'eSport professionnel ?",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "d102-2-3",
+            "title": "Ressources et communautés pour progresser",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 103,
+    "type": "DECOUVERTE",
+    "title": "Introduction au Management Sportif",
+    "category": "Sport",
+    "level": "Débutant",
+    "price": 0,
+    "currency": "XOF",
+    "duration": "3 heures",
+    "imageUrl": "https://images.unsplash.com/photo-1517649763962-0c623066013b?w=400&h=250&fit=crop",
+    "description": "Une première immersion dans la gestion du sport. Découvrez les rôles, les enjeux et les compétences clés pour travailler dans le management sportif.",
+    "objectives": [
+      "Comprendre les fondamentaux du management sportif",
+      "Identifier les acteurs de l'écosystème sportif",
+      "Explorer les débouchés professionnels"
+    ],
+    "trainerName": "Ibrahima Diallo",
+    "trainerRole": "Ancien directeur sportif, formateur expert en management sportif.",
+    "trainerBio": null,
+    "trainerAvatarUrl": null,
+    "testimonials": [
+      {
+        "name": "Baye Fall",
+        "stars": 4,
+        "text": "Très bon contenu d'introduction. Ça m'a donné envie de poursuivre avec la formation complète !"
+      }
+    ],
+    "published": true,
+    "modules": [
+      {
+        "title": "Le sport comme industrie",
+        "duration": "1h30",
+        "lessons": [
+          {
+            "code": "d103-1-1",
+            "title": "Le sport en chiffres",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "d103-1-2",
+            "title": "Les différents secteurs du sport professionnel",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "d103-1-3",
+            "title": "Acteurs publics et privés",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          }
+        ]
+      },
+      {
+        "title": "Les métiers du management sportif",
+        "duration": "1h30",
+        "lessons": [
+          {
+            "code": "d103-2-1",
+            "title": "Directeur sportif, manager, agent…",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "d103-2-2",
+            "title": "Parcours et formations pour y accéder",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "d103-2-3",
+            "title": "Témoignages de professionnels",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 104,
+    "type": "DECOUVERTE",
+    "title": "Créer du contenu Gaming",
+    "category": "eSport",
+    "level": "Débutant",
+    "price": 0,
+    "currency": "XOF",
+    "duration": "2 heures",
+    "imageUrl": "https://images.unsplash.com/photo-1542751371-adc38448a05e?w=400&h=250&fit=crop",
+    "description": "Découvrez les fondamentaux de la création de contenu gaming. Apprenez à vous lancer sur YouTube, Twitch ou TikTok en tant que créateur gaming.",
+    "objectives": [
+      "Comprendre les plateformes de streaming et de vidéo",
+      "Choisir son niche et son format de contenu",
+      "Poser les bases d'une communauté engagée"
+    ],
+    "trainerName": "Kevin Dubois",
+    "trainerRole": "Streamer professionnel – 500k abonnés Twitch",
+    "trainerBio": "Kevin Dubois est l'un des streamers francophones africains les plus suivis. En 3 ans, il a bâti une communauté de plus de 500 000 abonnés et partage ses secrets de croissance.",
+    "trainerAvatarUrl": "https://images.unsplash.com/photo-1463453091185-61582044d556?w=80&h=80&fit=crop&crop=face",
+    "testimonials": [
+      {
+        "name": "Thierno Diallo",
+        "stars": 5,
+        "text": "J'ai lancé ma chaîne YouTube une semaine après cette formation. Le contenu est actionnable et motivant !"
+      }
+    ],
+    "published": true,
+    "modules": [
+      {
+        "title": "Les plateformes gaming",
+        "duration": "1h",
+        "lessons": [
+          {
+            "code": "d104-1-1",
+            "title": "YouTube Gaming, Twitch, TikTok : comparatif",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "d104-1-2",
+            "title": "Monétisation et revenus d'un créateur",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "d104-1-3",
+            "title": "Équipement de base pour démarrer",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          }
+        ]
+      },
+      {
+        "title": "Créer et publier son premier contenu",
+        "duration": "1h",
+        "lessons": [
+          {
+            "code": "d104-2-1",
+            "title": "Trouver son angle et sa personnalité",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "d104-2-2",
+            "title": "Bases du montage vidéo gaming",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          },
+          {
+            "code": "d104-2-3",
+            "title": "Croissance organique et régularité",
+            "type": "TEXTE",
+            "content": null,
+            "videoUrl": null,
+            "duration": null
+          }
+        ]
+      }
+    ]
+  }
+]
