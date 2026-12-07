@@ -140,12 +140,12 @@ public class SessionReminderJob {
         String teacherNames = f.getTeachers().stream().map(t -> t.getPrenom() + " " + t.getNom())
                 .collect(Collectors.joining(", "));
         int count = 0;
-        for (User u : classroomService.learnersToNotify(f)) {
+        for (User u : classroomService.learnersToNotify(f).stream().filter(User::isEnabled).toList()) {
             events.publishEvent(new SessionReminderEvent(kind, false, u.getEmail(), u.getPrenom(), f.getId(), f.getTitle(),
                     index, moduleTitle, s.getStartsAt(), s.getDurationMinutes(), teacherNames));
             count++;
         }
-        for (User t : f.getTeachers()) {
+        for (User t : f.getTeachers().stream().filter(User::isEnabled).toList()) {
             events.publishEvent(new SessionReminderEvent(kind, true, t.getEmail(), t.getPrenom(), f.getId(), f.getTitle(),
                     index, moduleTitle, s.getStartsAt(), s.getDurationMinutes(), teacherNames));
             count++;

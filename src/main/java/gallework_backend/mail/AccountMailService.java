@@ -22,6 +22,7 @@ import org.springframework.transaction.event.TransactionalEventListener;
 import org.springframework.util.StringUtils;
 import org.springframework.web.util.HtmlUtils;
 
+import gallework_backend.admin.LearnerInvitedEvent;
 import gallework_backend.admin.TeacherInvitedEvent;
 import gallework_backend.auth.UserRegisteredEvent;
 import gallework_backend.classroom.SessionReminderEvent;
@@ -129,6 +130,32 @@ public class AccountMailService {
                 + HtmlUtils.htmlEscape(e.email()) + "</strong><br>Mot de passe provisoire : <strong style=\"font-family:monospace\">"
                 + HtmlUtils.htmlEscape(e.temporaryPassword()) + "</strong></p><p>" + HtmlUtils.htmlEscape(formations)
                 + "</p><p>" + HtmlUtils.htmlEscape(next) + "</p>", "Se connecter", link);
+        return new String[] {subject, text, html};
+    }
+
+    /** Identifiants d'un apprenant dont le compte a été créé par un admin. */
+    @Async
+    @TransactionalEventListener(phase = TransactionPhase.AFTER_COMMIT)
+    public void onLearnerInvited(LearnerInvitedEvent e) {
+        String[] mail = buildLearnerInvitation(e);
+        send(e.email(), mail[0], mail[1], mail[2]);
+    }
+
+    /** [sujet, texte, html] de l'email d'accès apprenant. */
+    String[] buildLearnerInvitation(LearnerInvitedEvent e) {
+        String subject = "Votre compte GalleWork Sports";
+        String intro = "Un administrateur vous a créé un compte apprenant sur GalleWork Sports.";
+        String next = "À votre première connexion, vous choisirez votre propre mot de passe, "
+                + "puis vous pourrez vous inscrire aux formations et les suivre depuis votre espace.";
+        String link = frontUrl + "/login";
+        String text = "Bonjour " + e.prenom() + ",\n\n" + intro + "\n\nEmail : " + e.email()
+                + "\nMot de passe provisoire : " + e.temporaryPassword() + "\n\n" + next
+                + "\n\nSe connecter : " + link + "\n\nL'équipe GalleWork Sports\n";
+        String html = wrapHtml("<p>Bonjour " + HtmlUtils.htmlEscape(e.prenom()) + ",</p><p>" + HtmlUtils.htmlEscape(intro)
+                + "</p><p style=\"background:#f3f4f6;padding:12px 16px;border-radius:8px\">Email : <strong>"
+                + HtmlUtils.htmlEscape(e.email()) + "</strong><br>Mot de passe provisoire : <strong style=\"font-family:monospace\">"
+                + HtmlUtils.htmlEscape(e.temporaryPassword()) + "</strong></p><p>" + HtmlUtils.htmlEscape(next) + "</p>",
+                "Se connecter", link);
         return new String[] {subject, text, html};
     }
 

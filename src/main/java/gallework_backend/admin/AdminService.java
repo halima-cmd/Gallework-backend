@@ -1,6 +1,7 @@
 package gallework_backend.admin;
 
 import java.security.SecureRandom;
+import java.time.Instant;
 import java.util.Comparator;
 import java.util.LinkedHashSet;
 import java.util.List;
@@ -20,9 +21,11 @@ import gallework_backend.admin.AdminDtos.AdminPaymentDto;
 import gallework_backend.admin.AdminDtos.AdminStatsDto;
 import gallework_backend.admin.AdminDtos.AdminUserDto;
 import gallework_backend.admin.AdminDtos.CreateTeacherRequest;
+import gallework_backend.admin.AdminDtos.CreateUserRequest;
 import gallework_backend.admin.AdminDtos.FormationRefDto;
 import gallework_backend.admin.AdminDtos.TeacherAccountDto;
 import gallework_backend.admin.AdminDtos.TeacherCredentialsDto;
+import gallework_backend.admin.AdminDtos.UserCredentialsDto;
 import gallework_backend.catalog.FormationCatalog;
 import gallework_backend.formation.Formation;
 import gallework_backend.formation.FormationRepository;
@@ -80,7 +83,64 @@ public class AdminService {
         return new AdminUserDto(u.getId(), u.getPrenom(), u.getNom(), u.getPrenom() + " " + u.getNom(),
                 u.getEmail(), u.getTelephone(), u.getRole().name(), u.getCreatedAt(), u.getGoogleId() != null,
                 enrollmentRepository.countByUserId(u.getId()),
-                paymentRepository.countByUserIdAndStatus(u.getId(), PaymentStatus.PAID));
+                paymentRepository.countByUserIdAndStatus(u.getId(), PaymentStatus.PAID),
+                u.isMustChangePassword(), u.getRevokedAt());
+    }
+
+    /**
+     * Compte créé depuis « Utilisateurs » : apprenant par défaut, ou professeur (sans formation, à affecter
+     * ensuite dans « Professeurs »). Mot de passe provisoire à changer à la première connexion, envoyé par email.
+     */
+    @Transactional
+    public UserCredentialsDto createUser(CreateUserRequest req) {
+        Role role;
+        try {
+            role = req.role() == null || req.role().isBlank() ? Role.ROLE_USER : Role.valueOf(req.role());
+        } catch (IllegalArgumentException e) {
+            throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "Rôle inconnu.");
+        }
+        if (role == Role.ROLE_ADMIN) {
+            throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "Le rôle administrateur ne se donne pas depuis le back-office.");
+        }
+        String email = req.email().trim().toLowerCase(Locale.ROOT);
+        if (userRepository.existsByEmail(email)) {
+            throw new ResponseStatusException(HttpStatus.CONFLICT, "Un compte existe déjà avec cet email.");
+        }
+        String temporary = temporaryPassword();
+        User u = new User();
+        u.setPrenom(req.prenom().trim());
+        u.setNom(req.nom().trim());
+        u.setEmail(email);
+        u.setTelephone(req.telephone() == null || req.telephone().isBlank() ? null : req.telephone().trim());
+        u.setPassword(passwordEncoder.encode(temporary));
+        u.setRole(role);
+        u.setMustChangePassword(true);
+        userRepository.save(u);
+        if (role == Role.ROLE_PROFESSEUR) {
+            events.publishEvent(new TeacherInvitedEvent(u.getEmail(), u.getPrenom(), temporary, List.of(), false));
+        } else {
+            events.publishEvent(new LearnerInvitedEvent(u.getEmail(), u.getPrenom(), temporary));
+        }
+        return new UserCredentialsDto(toUserDto(u), temporary);
+    }
+
+    /** Révoque (revoked = true) ou rétablit l'accès. Inscriptions et paiements restent intacts. */
+    @Transactional
+    public AdminUserDto setAccess(User admin, Long userId, boolean revoked) {
+        User u = userRepository.findById(userId)
+                .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND, "Utilisateur introuvable."));
+        if (u.getId().equals(admin.getId())) {
+            throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "Vous ne pouvez pas révoquer votre propre accès.");
+        }
+        if (u.getRole() == Role.ROLE_ADMIN) {
+            throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "L'accès d'un administrateur ne se révoque pas ici.");
+        }
+        if (revoked && u.getRevokedAt() == null) {
+            u.setRevokedAt(Instant.now());
+        } else if (!revoked) {
+            u.setRevokedAt(null);
+        }
+        return toUserDto(u);
     }
 
     /** ROLE_USER <-> ROLE_PROFESSEUR. Un professeur repassé apprenant est retiré de ses formations. */
