@@ -30,6 +30,9 @@ import lombok.RequiredArgsConstructor;
 @RequiredArgsConstructor
 public class AuthService {
 
+    static final String REVOKED_MESSAGE =
+            "L'accès à ce compte a été suspendu. Contactez l'équipe GalleWork Sports pour le rétablir.";
+
     private final UserRepository userRepository;
     private final PasswordEncoder passwordEncoder;
     private final JwtService jwtService;
@@ -69,7 +72,15 @@ public class AuthService {
                 .filter(u -> u.getPassword() != null) // compte Google sans mot de passe
                 .filter(u -> passwordEncoder.matches(req.password(), u.getPassword()))
                 .orElseThrow(() -> new BadCredentialsException("Email ou mot de passe incorrect."));
+        requireNotRevoked(user);
         return toResponse(user);
+    }
+
+    /** Vérifié après le mot de passe : on ne révèle pas à un inconnu qu'un compte existe et qu'il est révoqué. */
+    private static void requireNotRevoked(User user) {
+        if (user.isRevoked()) {
+            throw new ResponseStatusException(HttpStatus.FORBIDDEN, REVOKED_MESSAGE);
+        }
     }
 
     /**
@@ -99,6 +110,7 @@ public class AuthService {
                     return saved;
                 });
 
+        requireNotRevoked(user);
         return toResponse(user);
     }
 

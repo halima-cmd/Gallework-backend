@@ -43,6 +43,11 @@ public class JwtAuthenticationFilter extends OncePerRequestFilter {
             if (email != null) {
                 try {
                     UserDetails user = userDetailsService.loadUserByUsername(email);
+                    if (!user.isEnabled()) {
+                        // accès révoqué par un admin : requête anonyme (401 sur les routes protégées)
+                        chain.doFilter(request, response);
+                        return;
+                    }
                     var auth = new UsernamePasswordAuthenticationToken(user, null, user.getAuthorities());
                     auth.setDetails(new WebAuthenticationDetailsSource().buildDetails(request));
                     SecurityContextHolder.getContext().setAuthentication(auth);

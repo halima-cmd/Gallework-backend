@@ -24,7 +24,25 @@ public final class AdminDtos {
 
     public record AdminUserDto(Long id, String prenom, String nom, String nomComplet, String email,
                                String telephone, String role, Instant createdAt, boolean google,
-                               long formationsSuivies, long paiementsValides) {
+                               long formationsSuivies, long paiementsValides,
+                               boolean mustChangePassword, Instant revokedAt) {
+    }
+
+    /** Compte créé par l'admin depuis « Utilisateurs » : apprenant (par défaut) ou professeur. */
+    public record CreateUserRequest(
+            @NotBlank(message = "Prénom requis") @Size(max = 100) String prenom,
+            @NotBlank(message = "Nom requis") @Size(max = 100) String nom,
+            @NotBlank(message = "Email requis") @Email(message = "Email invalide") String email,
+            @Size(max = 30) String telephone,
+            String role) {
+    }
+
+    /** Réponse de création : le mot de passe provisoire n'est montré qu'une fois. */
+    public record UserCredentialsDto(AdminUserDto user, String temporaryPassword) {
+    }
+
+    /** revoked = true : révoque l'accès ; false : le rétablit. */
+    public record AccessRequest(@NotNull(message = "Indiquez si l'accès est révoqué") Boolean revoked) {
     }
 
     public record RoleRequest(@jakarta.validation.constraints.NotBlank(message = "Rôle requis") String role) {

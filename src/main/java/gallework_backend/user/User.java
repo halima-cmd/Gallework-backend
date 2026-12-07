@@ -63,9 +63,26 @@ public class User implements UserDetails {
     @Column(nullable = false, updatable = false)
     private Instant createdAt;
 
+    /**
+     * Accès révoqué par un admin (null = compte actif) : connexion refusée et jetons déjà émis rejetés.
+     * Les inscriptions et paiements sont conservés : rétablir l'accès rend tout à l'identique.
+     */
+    @Column
+    private Instant revokedAt;
+
     @PrePersist
     void onCreate() {
         createdAt = Instant.now();
+    }
+
+    public boolean isRevoked() {
+        return revokedAt != null;
+    }
+
+    /** Lu par le filtre JWT : un compte révoqué n'est plus authentifié, même avec un jeton encore valide. */
+    @Override
+    public boolean isEnabled() {
+        return revokedAt == null;
     }
 
     @Override

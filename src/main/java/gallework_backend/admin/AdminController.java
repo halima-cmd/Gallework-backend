@@ -15,14 +15,17 @@ import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.bind.annotation.ResponseStatus;
 import org.springframework.web.bind.annotation.RestController;
 
+import gallework_backend.admin.AdminDtos.AccessRequest;
 import gallework_backend.admin.AdminDtos.AdminPaymentDto;
 import gallework_backend.admin.AdminDtos.AdminStatsDto;
 import gallework_backend.admin.AdminDtos.AdminUserDto;
 import gallework_backend.admin.AdminDtos.CreateTeacherRequest;
+import gallework_backend.admin.AdminDtos.CreateUserRequest;
 import gallework_backend.admin.AdminDtos.RoleRequest;
 import gallework_backend.admin.AdminDtos.TeacherAccountDto;
 import gallework_backend.admin.AdminDtos.TeacherCredentialsDto;
 import gallework_backend.admin.AdminDtos.TeacherFormationsRequest;
+import gallework_backend.admin.AdminDtos.UserCredentialsDto;
 import gallework_backend.payment.PaymentService;
 import gallework_backend.payment.dto.PaymentDtos.RejectRequest;
 import gallework_backend.user.User;
@@ -46,6 +49,20 @@ public class AdminController {
     @GetMapping("/users")
     public List<AdminUserDto> users() {
         return adminService.users();
+    }
+
+    /** Crée un apprenant ou un professeur avec un mot de passe provisoire (envoyé par email, renvoyé une seule fois ici). */
+    @PostMapping("/users")
+    @ResponseStatus(HttpStatus.CREATED)
+    public UserCredentialsDto createUser(@Valid @RequestBody CreateUserRequest request) {
+        return adminService.createUser(request);
+    }
+
+    /** Révoque ou rétablit l'accès d'un compte (jamais un admin, jamais soi-même). */
+    @PatchMapping("/users/{id}/access")
+    public AdminUserDto setAccess(@AuthenticationPrincipal User admin, @PathVariable Long id,
+                                  @Valid @RequestBody AccessRequest request) {
+        return adminService.setAccess(admin, id, request.revoked());
     }
 
     /** Passe un compte en Professeur ou le repasse en Apprenant (les comptes admin ne sont pas modifiables ici). */
